@@ -150,6 +150,9 @@
                  "2026-10-17":  [
                                     "ai-agent-daily-check-ten-days"
                                 ],
+                 "2026-11-30":  [
+                                    "two-sessions-one-working-copy"
+                                ],
                  "2026-10-28":  [
                                     "claude-code-compaction-count-own-logs"
                                 ],
@@ -348,6 +351,9 @@
                                      "figure-legibility-display-size"
                                  ],
                   "2026-10-17":  [
+
+                                 ],
+                  "2026-11-30":  [
 
                                  ],
                   "2026-10-28":  [
