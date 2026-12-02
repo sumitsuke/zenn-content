@@ -195,6 +195,9 @@
                  "2026-09-25":  [
                                     "plugin-cost-benefit"
                                 ],
+                 "2026-12-01":  [
+                                    "two-watchdogs-silence-and-foreground"
+                                ],
                  "2026-11-27":  [
                                     "dont-fabricate-corrections"
                                 ],
@@ -397,6 +400,9 @@
                                  ],
                   "2026-09-25":  [
                                      "oracle-independence-caught-my-habits"
+                                 ],
+                  "2026-12-01":  [
+
                                  ],
                   "2026-11-27":  [
 
