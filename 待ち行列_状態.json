@@ -102,8 +102,8 @@
                  "2026-10-14":  [
                                     "search-tool-when-not-found-is-safe"
                                 ],
-                 "2026-09-21":  [
-                                    "transfer-size-vs-lcp-old-new"
+                 "2026-10-16":  [
+                                    "github-email-block-misses-old-and-unregistered"
                                 ],
                  "2026-09-27":  [
 
@@ -132,8 +132,8 @@
                  "2026-10-06":  [
                                     "font-subset-never-reached-production"
                                 ],
-                 "2026-11-28":  [
-                                    "sanitize-comments-fail-closed-original-match"
+                 "2026-12-04":  [
+                                    "overflow-zero-at-two-widths"
                                 ],
                  "2026-11-05":  [
 
@@ -165,6 +165,9 @@
                  "2026-10-27":  [
                                     "pwsh-766-startup-crash-update-notification"
                                 ],
+                 "2026-11-28":  [
+                                    "sanitize-comments-fail-closed-original-match"
+                                ],
                  "2026-09-18":  [
 
                                 ],
@@ -189,8 +192,8 @@
                  "2026-10-20":  [
                                     "wordpress-tamper-where-found"
                                 ],
-                 "2026-10-16":  [
-                                    "github-email-block-misses-old-and-unregistered"
+                 "2026-09-21":  [
+                                    "transfer-size-vs-lcp-old-new"
                                 ],
                  "2026-11-26":  [
 
@@ -314,7 +317,7 @@
                   "2026-10-14":  [
 
                                  ],
-                  "2026-09-21":  [
+                  "2026-10-16":  [
 
                                  ],
                   "2026-09-27":  [
@@ -344,7 +347,7 @@
                   "2026-10-06":  [
                                      "review-seven-rounds-same-error"
                                  ],
-                  "2026-11-28":  [
+                  "2026-12-04":  [
 
                                  ],
                   "2026-11-05":  [
@@ -377,6 +380,9 @@
                   "2026-10-27":  [
 
                                  ],
+                  "2026-11-28":  [
+
+                                 ],
                   "2026-09-18":  [
                                      "plugin-cost-benefit"
                                  ],
@@ -401,7 +407,7 @@
                   "2026-10-20":  [
 
                                  ],
-                  "2026-10-16":  [
+                  "2026-09-21":  [
 
                                  ],
                   "2026-11-26":  [
