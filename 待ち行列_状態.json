@@ -9,9 +9,6 @@
                  "2026-10-21":  [
                                     "sonnet-opus-subagent-six-tasks"
                                 ],
-                 "2026-10-11":  [
-                                    "outbound-network-guard-ci"
-                                ],
                  "2026-12-06":  [
                                     "cross-post-overlap-31-pairs"
                                 ],
@@ -59,9 +56,6 @@
                                 ],
                  "2026-10-31":  [
 
-                                ],
-                 "2026-12-04":  [
-                                    "overflow-zero-at-two-widths"
                                 ],
                  "2026-11-21":  [
 
@@ -129,17 +123,23 @@
                  "2026-09-24":  [
                                     "claude-code-startup-context-79k-88k"
                                 ],
+                 "2026-12-07":  [
+
+                                ],
                  "2026-09-19":  [
                                     "screenshot-ai-vs-dom-ten-rules"
                                 ],
                  "2026-09-29":  [
                                     "clicked-is-not-saved-browser-automation"
                                 ],
+                 "2026-10-19":  [
+
+                                ],
                  "2026-10-06":  [
                                     "font-subset-never-reached-production"
                                 ],
-                 "2026-09-18":  [
-
+                 "2026-12-04":  [
+                                    "overflow-zero-at-two-widths"
                                 ],
                  "2026-11-05":  [
 
@@ -177,6 +177,9 @@
                  "2026-11-28":  [
                                     "sanitize-comments-fail-closed-original-match"
                                 ],
+                 "2026-09-18":  [
+
+                                ],
                  "2026-10-29":  [
 
                                 ],
@@ -189,8 +192,8 @@
                  "2026-11-17":  [
                                     "review-seven-rounds-same-error"
                                 ],
-                 "2026-10-19":  [
-
+                 "2026-10-11":  [
+                                    "outbound-network-guard-ci"
                                 ],
                  "2026-09-30":  [
                                     "wordpress-handover-admin-vs-wpcli"
@@ -229,9 +232,6 @@
                                  ],
                   "2026-10-21":  [
 
-                                 ],
-                  "2026-10-11":  [
-                                     "overflow-zero-at-two-widths"
                                  ],
                   "2026-12-06":  [
 
@@ -279,9 +279,6 @@
                                      "rich-editor-three-rules"
                                  ],
                   "2026-10-31":  [
-
-                                 ],
-                  "2026-12-04":  [
 
                                  ],
                   "2026-11-21":  [
@@ -350,17 +347,23 @@
                   "2026-09-24":  [
                                      "ts7-compiler-api-tree-sitter"
                                  ],
+                  "2026-12-07":  [
+
+                                 ],
                   "2026-09-19":  [
                                      "ask-ai-to-cut-30-percent-stops-at-8"
                                  ],
                   "2026-09-29":  [
 
                                  ],
+                  "2026-10-19":  [
+
+                                 ],
                   "2026-10-06":  [
                                      "review-seven-rounds-same-error"
                                  ],
-                  "2026-09-18":  [
-                                     "plugin-cost-benefit"
+                  "2026-12-04":  [
+
                                  ],
                   "2026-11-05":  [
 
@@ -398,6 +401,9 @@
                   "2026-11-28":  [
 
                                  ],
+                  "2026-09-18":  [
+                                     "plugin-cost-benefit"
+                                 ],
                   "2026-10-29":  [
 
                                  ],
@@ -410,8 +416,8 @@
                   "2026-11-17":  [
 
                                  ],
-                  "2026-10-19":  [
-
+                  "2026-10-11":  [
+                                     "overflow-zero-at-two-widths"
                                  ],
                   "2026-09-30":  [
 
