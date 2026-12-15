@@ -150,8 +150,8 @@
                  "2026-10-06":  [
                                     "font-subset-never-reached-production"
                                 ],
-                 "2026-09-18":  [
-
+                 "2026-11-28":  [
+                                    "sanitize-comments-fail-closed-original-match"
                                 ],
                  "2026-11-05":  [
 
@@ -171,8 +171,8 @@
                  "2026-12-05":  [
 
                                 ],
-                 "2026-10-17":  [
-                                    "ai-agent-daily-check-ten-days"
+                 "2026-12-13":  [
+
                                 ],
                  "2026-11-30":  [
                                     "two-sessions-one-working-copy"
@@ -186,8 +186,8 @@
                  "2026-10-27":  [
                                     "pwsh-766-startup-crash-update-notification"
                                 ],
-                 "2026-11-28":  [
-                                    "sanitize-comments-fail-closed-original-match"
+                 "2026-09-18":  [
+
                                 ],
                  "2026-10-29":  [
 
@@ -203,6 +203,9 @@
                                 ],
                  "2026-10-11":  [
                                     "outbound-network-guard-ci"
+                                ],
+                 "2026-10-17":  [
+                                    "ai-agent-daily-check-ten-days"
                                 ],
                  "2026-09-30":  [
                                     "wordpress-handover-admin-vs-wpcli"
@@ -383,8 +386,8 @@
                   "2026-10-06":  [
                                      "review-seven-rounds-same-error"
                                  ],
-                  "2026-09-18":  [
-                                     "plugin-cost-benefit"
+                  "2026-11-28":  [
+
                                  ],
                   "2026-11-05":  [
 
@@ -404,7 +407,7 @@
                   "2026-12-05":  [
 
                                  ],
-                  "2026-10-17":  [
+                  "2026-12-13":  [
 
                                  ],
                   "2026-11-30":  [
@@ -419,8 +422,8 @@
                   "2026-10-27":  [
 
                                  ],
-                  "2026-11-28":  [
-
+                  "2026-09-18":  [
+                                     "plugin-cost-benefit"
                                  ],
                   "2026-10-29":  [
 
@@ -436,6 +439,9 @@
                                  ],
                   "2026-10-11":  [
                                      "overflow-zero-at-two-widths"
+                                 ],
+                  "2026-10-17":  [
+
                                  ],
                   "2026-09-30":  [
 
